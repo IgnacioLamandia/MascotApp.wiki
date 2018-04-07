@@ -1,4 +1,4 @@
-<h3>Proyecto: MascotApp.</h3> <img src="https://github.com/IgnacioLamandia/MascotApp/blob/master/mascotapp-frontend/src/assets/imgs/mascotapp-logo.png">
+<h2>Proyecto: MascotApp.</h2> <img src="https://github.com/IgnacioLamandia/MascotApp/blob/master/mascotapp-frontend/src/assets/imgs/mascotapp-logo.png">
 
 <br>
 
