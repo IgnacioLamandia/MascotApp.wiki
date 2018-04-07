@@ -20,7 +20,7 @@
         <a href="http://hibernate.org/">Hibernate</a> : ORM
     </li>
     <li>
-        <a href="https://ionicframework.com/">Ionic 2</a> : framework para aplicaciones híbridas multiplataforma
+        <a href="https://ionicframework.com/">Ionic 3</a> : framework para aplicaciones híbridas multiplataforma
     </li>
 </ul>
 
