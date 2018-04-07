@@ -1,18 +1,12 @@
 <h2>Proyecto: MascotApp.</h2> <img src="https://github.com/IgnacioLamandia/MascotApp/blob/master/mascotapp-frontend/src/assets/imgs/mascotapp-logo.png">
 
-<br>
-
 <h4>Objetivo</h4>
 
 <p> El objetivo es crear una aplicación para registrar y difundir mascotas perdidas o puestas en adopción. La aplicación también permitirá conectar a cuidadores de mascotas con gente que necesitan que se las cuiden.</p>
 
-<br>
-
 <h4>Motivación</h4>
 
 <p>Brindar una aplicación sencilla y gratuita para que gente que perdió, encontró, quiera dar en adopción una mascota, pueda publicar indicando el lugar exacto y que estas publicaciones se muestren a gente de alrededor.</p>
-
-<br>
 
 <h4>Tecnologías involucradas:</h4>
 <ul>
@@ -29,8 +23,6 @@
         <a href="https://ionicframework.com/">Ionic 2</a> : framework para aplicaciones híbridas multiplataforma
     </li>
 </ul>
-
-<br>
 
 <h4>Alcance:</h4>
 
