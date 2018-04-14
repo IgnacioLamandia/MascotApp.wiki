@@ -1,4 +1,4 @@
-# Prueba de concepto
+# Diagrama de arquitectura
 
 ## Descripción del escenario
 
