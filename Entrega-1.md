@@ -17,6 +17,7 @@ Agregar la funcionalidad de sacar una foto con el dispositivo al momento de llen
 
 * ### Ver publicación en mapa
 *20 points*
+
 Ver la direccion exacta de una publicacion reflejada en un mapa (Google Maps)
 
 * ### Poder guardar comentarios en publicaciones
