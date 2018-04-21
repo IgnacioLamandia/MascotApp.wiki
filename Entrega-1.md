@@ -24,3 +24,10 @@ Ver la direccion exacta de una publicacion reflejada en un mapa (Google Maps)
 *6 points*
 
 Permitirle a los ususarios agregar comentarios relacionados a una publicacion específica.
+
+<img src="https://github.com/IgnacioLamandia/MascotApp/blob/master/doc/Entrega1/CU-Entrega.png">
+
+# Modelo:
+
+<img src="https://github.com/IgnacioLamandia/MascotApp/blob/master/doc/Entrega1/UML-Entrega1.png">
+
