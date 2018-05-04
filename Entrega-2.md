@@ -16,3 +16,5 @@ Se implemento un servicio de login que le permite al usuario utilizar su cuenta 
 Agregar la funcionalidad de sacar una foto con el dispositivo al momento de llenar el formulario de Nueva Publicación, esto permitira que el usuario pueda sacar una foto de la mascota sin la nececidad de tenerla almacenada previamente.
 
 # Modelo:
+
+<img src="https://github.com/IgnacioLamandia/MascotApp/blob/branch1/doc/Entrega2/UML-Entrega2.png">
