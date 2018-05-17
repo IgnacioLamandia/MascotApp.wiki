@@ -19,4 +19,4 @@ Agregar la funcionalidad de sacar una foto con el dispositivo al momento de llen
 
 # Modelo:
 
-<img src="https://github.com/IgnacioLamandia/MascotApp/blob/branch1/doc/Entrega2/UML-Entrega1.png">
+<img src="https://github.com/IgnacioLamandia/MascotApp/blob/branch1/doc/Entrega2/UML-Entrega2.png">
