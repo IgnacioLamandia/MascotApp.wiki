@@ -10,7 +10,7 @@ Ver la dirección exacta de una publicación reflejada en un mapa de Google Maps
 
 * ### Poder guardar comentarios en publicaciones
 
-Permitirle a los usuarios agregar comentarios relacionados a una publicación específica. El usuario selecciona el botón "Ver más" de la publicación que quiere comentar. El sistema redirecciona al usuario a la página de información de la publicación que seleccionó. En la misma encontrará en la parte inferior una caja de comentarios con un formulario que le solicita un nombre, un email y el texto de su comentario. Luego de completados esos campos el usuario selecciona el botón "Comentar". El sistema le muestra su comentario recientemente realizado agregado a lista de comentarios de la publicación.
+Permitirle a los usuarios agregar comentarios relacionados a una publicación específica. El usuario selecciona el botón "Ver más" de la publicación que quiere comentar. El sistema redirecciona al usuario a la página de información de la publicación que seleccionó. En la misma encontrará en la parte inferior una caja de comentarios con un formulario que le solicita un nombre, un email y el texto de su comentario. Luego de completados esos campos el usuario selecciona el botón "Comentar". El sistema le muestra el comentario recientemente realizado en la lista de comentarios de la publicación.
 
 <img src="https://github.com/IgnacioLamandia/MascotApp/blob/branch1/doc/Entrega1/CU-Entrega1.png">
 
